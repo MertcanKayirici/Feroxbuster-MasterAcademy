@@ -83,7 +83,7 @@ Whether you are beginning your web enumeration journey or expanding your penetra
 ## 🤖 AI Learning Assistant
 
 <p align="center">
-  <img src="Assets/Logos/logo.png" alt="Feroxbuster Master Academy Logo" width="300">
+  <img src="Assets/Screenshots/02_Plugin_Overview.png" alt="Feroxbuster Master Academy Logo" width="500">
 </p>
 
 <p align="center">
@@ -117,22 +117,28 @@ Explore the visual learning materials and technical diagrams included in the aca
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>HTTP Request & Response</strong><br><br>
-      <img src="Assets/Diagrams/01_HTTP_Request_Response.png" width="100%" alt="HTTP Request and Response Diagram">
+      <strong>Academy Introduction</strong><br><br>
+      <img src="Assets/Screenshots/01_Academy_Introduction.png" width="100%" alt="Academy Introduction">
     </td>
     <td align="center" width="50%">
-      <strong>Feroxbuster Architecture</strong><br><br>
-      <img src="Assets/Diagrams/02_Feroxbuster_Architecture.png" width="100%" alt="Feroxbuster Architecture Diagram">
+      <strong>AI Learning Assistant</strong><br><br>
+      <img src="Assets/Screenshots/02_Plugin_Overview.png" width="100%" alt="AI Learning Assistant">
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <strong>Discovery Workflow</strong><br><br>
-      <img src="Assets/Diagrams/03_Discovery_Workflow.png" width="100%" alt="Feroxbuster Discovery Workflow">
+      <strong>Feroxbuster Cheat Sheet</strong><br><br>
+      <img src="Assets/Screenshots/03_Feroxbuster_Cheat_Sheet.png" width="100%" alt="Feroxbuster Cheat Sheet">
     </td>
     <td align="center" width="50%">
-      <strong>Recursive Scanning Workflow</strong><br><br>
-      <img src="Assets/Diagrams/04_Recursive_Scanning_Workflow.png" width="100%" alt="Recursive Scanning Workflow">
+      <strong>Knowledge Check</strong><br><br>
+      <img src="Assets/Screenshots/04_Knowledge_Check_Basics.png" width="100%" alt="Knowledge Check Basics">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Answer Explanation</strong><br><br>
+      <img src="Assets/Screenshots/05_Knowledge_Check_Timeout.png" width="100%" alt="Knowledge Check Timeout">
     </td>
   </tr>
 </table>
